@@ -1,0 +1,7 @@
+# Konfigurasi log /yusup-taste. Dibaca oleh scripts/validate_library.py dan generate_readme.py
+redesign:
+  min_levers: 3             # minimal tuas yang harus berubah (skill/references/yusup-scorecard.md)
+levers: [fokus, headline, layout, bukti, warna]
+statuses: [draft, dipakai, live, menang, kalah]
+platforms: ["Meta 4:5", "Meta 9:16", "Landing page", "Poster", "Lainnya"]
+image_tools: [Gemini Nano Banana, Higgsfield, Lainnya]

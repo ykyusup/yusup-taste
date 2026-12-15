@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.env
+# Aset mentah besar: simpan di storage lain, bukan di git
+*.psd
+*.mov
+*.mp4
+dist/
